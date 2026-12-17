@@ -1,0 +1,27 @@
+# Local runtime, model weights and generated/user data
+.venv/
+venv/
+vendor/
+models/
+outputs/
+.cache/
+.env
+.env.*
+*.ckpt
+*.safetensors
+*.pt
+*.pth
+*.glb
+*.obj
+*.stl
+*.log
+# Python and editors
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,102 @@
+[
+  {
+    "case": "L-bracket",
+    "recorded_version": "0.8.1-mesh-studio",
+    "date": "2026-12-17",
+    "input_mode": "raw",
+    "prompt_applied": false,
+    "settings": {
+      "seed": 42,
+      "steps": 30,
+      "octree_resolution": 256,
+      "num_chunks": 4000,
+      "guidance_scale": 5.0,
+      "requested_allocator_limit_gib": 11.5
+    },
+    "runtime": {
+      "torch": "2.6.0+cu124",
+      "cuda": "12.4",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "total_gpu_gib": 15.99169921875,
+      "upstream_commit": "82920d643c0dc2f7bfd7255f45f62d386edfe60c"
+    },
+    "total_seconds": 74.448,
+    "timings_seconds": {
+      "image_preparation": 0.017,
+      "runtime_preflight": 3.056,
+      "model_loading": 33.869,
+      "shape_generation": 31.257,
+      "mesh_validation": 0.292,
+      "export_and_reimport": 2.409,
+      "preview": 3.464
+    },
+    "peak_torch_allocated_gib": 7.626888275146484,
+    "peak_torch_reserved_gib": 8.017578125,
+    "geometry": {
+      "vertices": 188208,
+      "faces": 376420,
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "degenerate_faces": 0,
+      "is_volume": true
+    },
+    "reimport_formats": [
+      "glb",
+      "obj",
+      "stl"
+    ],
+    "status": "exported_ungraded",
+    "visual_accuracy": "ungraded"
+  },
+  {
+    "case": "Mushroom",
+    "recorded_version": "0.8.1-mesh-studio",
+    "date": "2026-12-17",
+    "input_mode": "raw",
+    "prompt_applied": false,
+    "settings": {
+      "seed": 42,
+      "steps": 30,
+      "octree_resolution": 256,
+      "num_chunks": 4000,
+      "guidance_scale": 5.0,
+      "requested_allocator_limit_gib": 11.5
+    },
+    "runtime": {
+      "torch": "2.6.0+cu124",
+      "cuda": "12.4",
+      "gpu": "NVIDIA GeForce RTX 4070 Ti SUPER",
+      "total_gpu_gib": 15.99169921875,
+      "upstream_commit": "82920d643c0dc2f7bfd7255f45f62d386edfe60c"
+    },
+    "total_seconds": 60.689,
+    "timings_seconds": {
+      "image_preparation": 0.012,
+      "runtime_preflight": 4.87,
+      "model_loading": 19.373,
+      "shape_generation": 30.766,
+      "mesh_validation": 0.237,
+      "export_and_reimport": 2.107,
+      "preview": 3.262
+    },
+    "peak_torch_allocated_gib": 7.626888275146484,
+    "peak_torch_reserved_gib": 8.017578125,
+    "geometry": {
+      "vertices": 163672,
+      "faces": 327340,
+      "watertight": true,
+      "winding_consistent": true,
+      "body_count": 1,
+      "degenerate_faces": 0,
+      "is_volume": true
+    },
+    "reimport_formats": [
+      "glb",
+      "obj",
+      "stl"
+    ],
+    "status": "exported_ungraded",
+    "visual_accuracy": "ungraded"
+  }
+]
